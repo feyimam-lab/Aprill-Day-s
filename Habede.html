@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HBD SAYANGG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body
+    style="
+      background-image: url(https://i.pinimg.com/736x/ba/b2/2f/bab22fd9dd09b1db79bbd8b5bacfde0e.jpg);
+    "
+    class="flex justify-center h-screen items-center"
+  >
+    <div
+      class="bg-white border px-8 py-6 border-4 border-pink-300 shadow-lg shadow-pink-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80"
+      id="kartu"
+    >
+      <h1 class="text-3xl">Happy Birthday</h1>
+      <h1
+        class="text-4xl text-pink-500 font-bold animate__animated animate__pulse animate__infinite"
+      >
+        APRILL
+      </h1>
+      <button
+        class="p-2 bg-pink-600 text-white rounded mt-5 hover:bg-pink-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada"
+        onclick="ubahKartu()"
+      >
+        Klik Disini Sayang 
+      </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 },
+      });
+      let kartu = document.getElementById("kartu");
+      function ubahKartu() {
+        kartu.innerHTML = `    <h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+      
+          Happy 21 y.o Aprill,
+
+Diusia yang baru ini artinya akan ada cerita baru, tanggung jawab baru kedepannya siap tidak siap harus dijalanin tapi sambil senyum okayy? kalau mau ngeluh boleh banget apalagi kalau ngeluhnya ke saya hehey 
+
+Semoga diumur ini selalu dikelilingi hal" baik, dimudahkan segala urusannya, dan diberikan keceriaan setiap hari just be you and spread happyness to those around youu.
+
+Be Happy Sayang
+    </h1>
+    <h2 class="mt-3 animate__animated animate__fadeIn">
+      - Dari : Imamm -
+    </h2>
+    <button
+      class="p-2 bg-slate-900 text-white rounded mt-5 hover:bg-slate-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada"
+      onclick="refresh()"
+    >
+      Tutup
+    </button>
+    `;
+      }
+      function refresh() {
+        location.reload();
+      }
+    </script>
+  </body>
+</html>
